@@ -1,6 +1,7 @@
 import "./globals.css";
-// import "../../packages/ui/globals.css";
+
 import type { Metadata } from "next";
+import { type JSX } from "react";
 import { Inter } from "next/font/google";
 import { Providers } from "../providers";
 import { AppbarClient } from "../components/AppbarClient";
@@ -16,7 +17,7 @@ export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
-}>) {
+}>): JSX.Element {
   return (
     <html lang="en">
       <Providers>
