@@ -11,6 +11,7 @@ app.use(express.json());
 app.post("/hdfcWebhhok", async (req, res) => {
   // TODO: Add zod validation here?
   //TODO: HDFC bank should ideally send us a secret so we know this is sent by them
+  // TODO: update "successfull" to the transactions that are "processing" and not other than that
 
   const paymentinformation: {
     token: string;
